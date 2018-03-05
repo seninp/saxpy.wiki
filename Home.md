@@ -5,3 +5,5 @@ Welcome to the saxpy wiki!
 * working with `rst`, `md`:
 
    ` pandoc --from=markdown --to=rst --output=README.rst README.md`
+
+* http://scipydirect.readthedocs.io/en/latest/
